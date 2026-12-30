@@ -39,3 +39,9 @@ npm run dev      # http://localhost:5173 (proxies /api -> 127.0.0.1:4000)
 Sign in → open **Settings** → **Developer API Keys** to generate scoped keys (`cws_field_*` or `cws_live_*`) with SHA-256 hashing, per-minute rate limiting, revoke/delete, live API tester, and audit log.
 # CWS
 # CWS
+---
+
+## Pull Request Update
+- **Task:** `proj/TS3384` — Add clip playback and spectrogram viewing
+- **Workflow:** Clip-review prototype using permitted sample inputs with anonymized clip identifiers (confidential recording locations hidden).
+- **Status:** Submitted via Pull Request from `clip-review-workflow` to `main`.
