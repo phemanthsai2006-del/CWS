@@ -1,0 +1,4 @@
+clip_id,reference_label,reviewer_decision,corrected_label,reviewer_id,review_timestamp,model_version,provenance_source,label_status,confidence_score,notes,location_redacted
+CWS-SMP-001,Malabar Whistling Thrush,Confirm,,REV-01,2026-12-30T18:20:00+00:00,birdnet-v2.4-sample,permitted_sample_dataset,checked,0.92,Clear whistling harmonics across 1-4 kHz; no site metadata saved.,true
+CWS-SMP-002,Spotted Dove,Correct,Emerald Dove,REV-01,2026-12-30T18:22:15+00:00,birdnet-v2.4-sample,research_team_curated,checked,0.68,Call rhythm matches Emerald Dove rather than Spotted Dove.,true
+CWS-SMP-003,NA,Uncertain,,REV-01,2026-12-30T18:25:40+00:00,birdnet-v2.4-sample,field_validation_redacted,uncertain,0.41,Heavy rain interference; flagged for ecologist re-review.,true
