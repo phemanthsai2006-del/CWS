@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1c3022" />
+      <stop offset="100%" stop-color="#090e0b" />
+    </radialGradient>
+    <linearGradient id="greenBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76d84c" />
+      <stop offset="55%" stop-color="#48a832" />
+      <stop offset="100%" stop-color="#276e24" />
+    </linearGradient>
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#61c742" />
+      <stop offset="100%" stop-color="#1e5e22" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="url(#bg2)" />
+  <circle cx="150" cy="50" r="38" fill="#2c5938" opacity="0.25" />
+  <!-- Branch -->
+  <path d="M16 156 Q92 146 184 158" stroke="#3c3024" stroke-width="10" stroke-linecap="round" fill="none" />
+  <!-- Long Tail -->
+  <path d="M118 134 L178 192 L166 196 L108 140 Z" fill="#2d7b3a" />
+  <!-- Body -->
+  <ellipse cx="102" cy="112" rx="34" ry="26" transform="rotate(-28 102 112)" fill="url(#greenBody)" />
+  <!-- Wing -->
+  <path d="M88 104 Q118 96 136 126 Q108 134 84 118 Z" fill="url(#wingGrad)" />
+  <!-- Head -->
+  <circle cx="84" cy="70" r="20" fill="url(#greenBody)" />
+  <!-- Rose & black neck ring -->
+  <path d="M68 82 Q84 90 100 80" stroke="#181b1a" stroke-width="3.2" fill="none" stroke-linecap="round" />
+  <path d="M72 86 Q86 93 101 83" stroke="#f472b6" stroke-width="2.6" fill="none" stroke-linecap="round" />
+  <!-- Hooked red beak -->
+  <path d="M66 64 Q50 64 49 77 Q56 75 65 74 Z" fill="#ef4444" />
+  <path d="M64 74 Q56 76 56 80 Q62 80 67 77 Z" fill="#7f1d1d" />
+  <!-- Eye -->
+  <circle cx="77" cy="66" r="3.8" fill="#fef08a" />
+  <circle cx="77" cy="66" r="2" fill="#090a09" />
+  <circle cx="76" cy="65" r="0.9" fill="#ffffff" />
+  <!-- Feet -->
+  <path d="M96 136 L94 148 M106 135 L104 147" stroke="#64748b" stroke-width="2.8" stroke-linecap="round" />
+</svg>

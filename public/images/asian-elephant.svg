@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Asian Elephant silhouette in forest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1F17"/>
+      <stop offset="55%" stop-color="#142E24"/>
+      <stop offset="100%" stop-color="#070B12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="65%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <rect width="600" height="400" fill="url(#glow)"/>
+  <g opacity="0.18" stroke="#34D399" stroke-width="2" fill="none">
+    <path d="M40 320 Q120 260 200 320 T360 320 T560 320"/>
+    <path d="M70 110 C120 90 170 130 220 110"/>
+    <path d="M390 85 C430 65 480 105 530 85"/>
+  </g>
+  <g fill="#08120E" stroke="#34D399" stroke-opacity="0.45" stroke-width="2.5">
+    <path d="M160 290 L160 205 C160 155 205 125 270 125 C325 125 360 140 385 162 C412 162 436 176 446 204 C454 226 456 260 468 278 C474 287 466 297 456 295 C441 291 434 268 429 240 C422 238 415 236 408 232 L408 290 L382 290 L382 246 L354 246 L354 290 L328 290 L328 242 C300 248 265 248 238 242 L238 290 L212 290 L212 246 L186 246 L186 290 Z"/>
+    <path d="M348 158 C362 142 396 150 398 182 C400 205 384 222 365 218 C348 214 338 176 348 158 Z" fill="#10281F"/>
+    <path d="M418 228 C442 236 462 230 478 216" fill="none" stroke="#BEFFDC" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="406" cy="186" r="3" fill="#34D399"/>
+  </g>
+  <g fill="#34D399" opacity="0.5">
+    <rect x="40" y="346" width="520" height="2" rx="1"/>
+  </g>
+  <text x="40" y="54" fill="#BEFFDC" font-family="Inter, sans-serif" font-size="14" font-weight="600" letter-spacing="1.6">ENDANGERED • ELEPHAS MAXIMUS</text>
+  <text x="40" y="376" fill="#9CA3AF" font-family="monospace" font-size="12">Infrasonic Band: 0.02 – 0.9 kHz</text>
+</svg>
